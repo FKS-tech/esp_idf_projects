@@ -1,0 +1,1188 @@
+Command: /home/f-k-s/.espressif/python_env/idf6.0_py3.12_env/bin/python /home/f-k-s/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/f-k-s/esp/projetos/subscriber_led/build/subscriber_led.elf /home/f-k-s/esp/projetos/subscriber_led/build/bootloader/bootloader.elf -m '/home/f-k-s/.espressif/python_env/idf6.0_py3.12_env/bin/python' '/home/f-k-s/esp/esp-idf/tools/idf.py'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6376
+load:0x40078000,len:15900
+ho 0 tail 12 room 4
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (29) boot: ESP-IDF v6.0-dev-2954-g5ab96242e8 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Oct 20 2025 16:07:09[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.0[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (39) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (46) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (66) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (79) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1ea0ch (125452) map[0m
+[0;32mI (134) esp_image: segment 1: paddr=0002ea34 vaddr=3ffb0000 size=015e4h (  5604) load[0m
+[0;32mI (137) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=a0e40h (659008) map[0m
+[0;32mI (373) esp_image: segment 3: paddr=000d0e68 vaddr=3ffb15e4 size=02b58h ( 11096) load[0m
+[0;32mI (378) esp_image: segment 4: paddr=000d39c8 vaddr=40080000 size=1570ch ( 87820) load[0m
+[0;32mI (414) esp_image: segment 5: paddr=000e90dc vaddr=50000000 size=00024h (    36) load[0m
+[0;32mI (425) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (425) boot: Disabling RNG early entropy source...[0m
+[0;32mI (435) cpu_start: Multicore app[0m
+[0;32mI (443) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (444) cpu_start: Pro cpu start user code[0m
+[0;32mI (444) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (445) app_init: Application information:[0m
+[0;32mI (449) app_init: Project name:     subscriber_led[0m
+[0;32mI (454) app_init: App version:      1[0m
+[0;32mI (457) app_init: Compile time:     Oct 20 2025 16:07:24[0m
+[0;32mI (462) app_init: ELF file SHA256:  f70ad0842...[0m
+[0;32mI (467) app_init: ESP-IDF:          v6.0-dev-2954-g5ab96242e8[0m
+[0;32mI (472) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (476) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (480) efuse_init: Chip rev:         v3.0[0m
+[0;32mI (484) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (490) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (495) heap_init: At 3FFB8AB8 len 00027548 (157 KiB): DRAM[0m
+[0;32mI (500) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (506) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (511) heap_init: At 4009570C len 0000A8F4 (42 KiB): IRAM[0m
+[0;33mW (518) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (530) spi_flash: detected chip: generic[0m
+[0;32mI (533) spi_flash: flash io: dio[0m
+[0;33mW (536) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (550) main_task: Started on CPU0[0m
+[0;32mI (560) main_task: Calling app_main()[0m
+[0;32mI (590) wifi:wifi driver task: 3ffc0b14, prio:23, stack:6656, core=0[0m
+[0;32mI (600) wifi:wifi firmware version: 62a31eb[0m
+[0;32mI (600) wifi:wifi certification version: v7.0[0m
+[0;32mI (600) wifi:config NVS flash: enabled[0m
+[0;32mI (600) wifi:config nano formatting: disabled[0m
+[0;32mI (610) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (610) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (620) wifi:Init management short buffer num: 32[0m
+[0;32mI (620) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (630) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (630) wifi:Init static rx buffer num: 10[0m
+[0;32mI (630) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (640) wifi_init: rx ba win: 6[0m
+[0;32mI (640) wifi_init: accept mbox: 6[0m
+[0;32mI (640) wifi_init: tcpip mbox: 32[0m
+[0;32mI (650) wifi_init: udp mbox: 6[0m
+[0;32mI (650) wifi_init: tcp mbox: 6[0m
+[0;32mI (650) wifi_init: tcp tx win: 5760[0m
+[0;32mI (650) wifi_init: tcp rx win: 5760[0m
+[0;32mI (660) wifi_init: tcp mss: 1440[0m
+[0;32mI (660) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (660) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (670) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (680) phy_init: phy_version 4861,b71b5ad,Aug  5 2025,11:16:06[0m
+[0;32mI (760) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (790) wifi:mode : sta (08:b6:1f:36:7e:ac)[0m
+[0;32mI (790) wifi:enable tsf[0m
+[0;32mI (790) MQTT_SUB: Wi-Fi inicializado, tentando conectar em: CASA_NOVA[0m
+[0;32mI (800) MQTT_SUB: Iniciando conexão Wi-Fi com: CASA_NOVA[0m
+[0;32mI (810) wifi:new:<7,0>, old:<1,0>, ap:<255,255>, sta:<7,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (810) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (830) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (850) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (880) wifi:connected with CASA_NOVA, aid = 25, channel 7, BW20, bssid = 98:e6:5b:16:3e:f1[0m
+[0;32mI (880) wifi:security: WPA2-PSK, phy: bgn, rssi: -64[0m
+[0;32mI (880) wifi:pm start, type: 1[0m
+
+[0;32mI (880) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (920) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (950) wifi:<ba-add>idx:0 (ifx:0, 98:e6:5b:16:3e:f1), tid:0, ssn:3, winSize:64[0m
+[0;32mI (2130) esp_netif_handlers: sta ip: 192.168.1.10, mask: 255.255.255.0, gw: 192.168.1.1[0m
+[0;32mI (2130) MQTT_SUB: Wi-Fi conectado, IP: 192.168.1.10[0m
+[0;32mI (2130) MQTT_SUB: Conexão Wi-Fi estabelecida com sucesso.[0m
+[0;32mI (2130) MQTT_SUB: Iniciando cliente MQTT...[0m
+[0;32mI (2150) MQTT_SUB: Cliente MQTT iniciado com sucesso.[0m
+[0;32mI (2870) MQTT_SUB: MQTT conectado[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6376
+load:0x40078000,len:15900
+ho 0 tail 12 room 4
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (29) boot: ESP-IDF v6.0-dev-2954-g5ab96242e8 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Oct 20 2025 16:07:09[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.0[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (39) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (46) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (66) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (79) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1ea0ch (125452) map[0m
+[0;32mI (134) esp_image: segment 1: paddr=0002ea34 vaddr=3ffb0000 size=015e4h (  5604) load[0m
+[0;32mI (137) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=a0e40h (659008) map[0m
+[0;32mI (373) esp_image: segment 3: paddr=000d0e68 vaddr=3ffb15e4 size=02b58h ( 11096) load[0m
+[0;32mI (378) esp_image: segment 4: paddr=000d39c8 vaddr=40080000 size=1570ch ( 87820) load[0m
+[0;32mI (414) esp_image: segment 5: paddr=000e90dc vaddr=50000000 size=00024h (    36) load[0m
+[0;32mI (425) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (425) boot: Disabling RNG early entropy source...[0m
+[0;32mI (435) cpu_start: Multicore app[0m
+[0;32mI (443) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (444) cpu_start: Pro cpu start user code[0m
+[0;32mI (444) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (445) app_init: Application information:[0m
+[0;32mI (449) app_init: Project name:     subscriber_led[0m
+[0;32mI (454) app_init: App version:      1[0m
+[0;32mI (457) app_init: Compile time:     Oct 20 2025 16:07:24[0m
+[0;32mI (462) app_init: ELF file SHA256:  f70ad0842...[0m
+[0;32mI (467) app_init: ESP-IDF:          v6.0-dev-2954-g5ab96242e8[0m
+[0;32mI (472) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (476) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (480) efuse_init: Chip rev:         v3.0[0m
+[0;32mI (484) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (490) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (495) heap_init: At 3FFB8AB8 len 00027548 (157 KiB): DRAM[0m
+[0;32mI (500) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (506) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (511) heap_init: At 4009570C len 0000A8F4 (42 KiB): IRAM[0m
+[0;33mW (518) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (530) spi_flash: detected chip: generic[0m
+[0;32mI (533) spi_flash: flash io: dio[0m
+[0;33mW (536) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (550) main_task: Started on CPU0[0m
+[0;32mI (560) main_task: Calling app_main()[0m
+[0;32mI (590) wifi:wifi driver task: 3ffc0b14, prio:23, stack:6656, core=0[0m
+[0;32mI (600) wifi:wifi firmware version: 62a31eb[0m
+[0;32mI (600) wifi:wifi certification version: v7.0[0m
+[0;32mI (600) wifi:config NVS flash: enabled[0m
+[0;32mI (600) wifi:config nano formatting: disabled[0m
+[0;32mI (610) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (610) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (620) wifi:Init management short buffer num: 32[0m
+[0;32mI (620) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (630) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (630) wifi:Init static rx buffer num: 10[0m
+[0;32mI (630) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (640) wifi_init: rx ba win: 6[0m
+[0;32mI (640) wifi_init: accept mbox: 6[0m
+[0;32mI (640) wifi_init: tcpip mbox: 32[0m
+[0;32mI (650) wifi_init: udp mbox: 6[0m
+[0;32mI (650) wifi_init: tcp mbox: 6[0m
+[0;32mI (650) wifi_init: tcp tx win: 5760[0m
+[0;32mI (650) wifi_init: tcp rx win: 5760[0m
+[0;32mI (660) wifi_init: tcp mss: 1440[0m
+[0;32mI (660) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (660) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (670) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (680) phy_init: phy_version 4861,b71b5ad,Aug  5 2025,11:16:06[0m
+[0;32mI (770) wifi:mode : sta (08:b6:1f:36:7e:ac)[0m
+[0;32mI (770) wifi:enable tsf[0m
+[0;32mI (770) MQTT_SUB: Wi-Fi inicializado, tentando conectar em: CASA_NOVA[0m
+[0;32mI (770) MQTT_SUB: Iniciando conexão Wi-Fi com: CASA_NOVA[0m
+[0;32mI (790) wifi:new:<7,0>, old:<1,0>, ap:<255,255>, sta:<7,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (790) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (800) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (810) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (830) wifi:connected with CASA_NOVA, aid = 25, channel 7, BW20, bssid = 98:e6:5b:16:3e:f1[0m
+[0;32mI (840) wifi:security: WPA2-PSK, phy: bgn, rssi: -72[0m
+[0;32mI (840) wifi:pm start, type: 1[0m
+
+[0;32mI (840) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (890) wifi:<ba-add>idx:0 (ifx:0, 98:e6:5b:16:3e:f1), tid:0, ssn:3, winSize:64[0m
+[0;32mI (910) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (1940) esp_netif_handlers: sta ip: 192.168.1.10, mask: 255.255.255.0, gw: 192.168.1.1[0m
+[0;32mI (1940) MQTT_SUB: Wi-Fi conectado, IP: 192.168.1.10[0m
+[0;32mI (1940) MQTT_SUB: Conexão Wi-Fi estabelecida com sucesso.[0m
+[0;32mI (1940) MQTT_SUB: Iniciando cliente MQTT...[0m
+[0;32mI (1950) MQTT_SUB: Cliente MQTT iniciado com sucesso.[0m
+[0;32mI (2550) MQTT_SUB: MQTT conectado[0m
+[0;32mI (175300) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (175300) MQTT_SUB: LED ligado[0m
+����������������������������������������������������������������0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6376
+load:0x40078000,len:15900
+ho 0 tail 12 room 4
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (29) boot: ESP-IDF v6.0-dev-2954-g5ab96242e8 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Oct 20 2025 16:07:09[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.0[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (39) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (46) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (66) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (79) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1ea0ch (125452) map[0m
+[0;32mI (134) esp_image: segment 1: paddr=0002ea34 vaddr=3ffb0000 size=015e4h (  5604) load[0m
+[0;32mI (137) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=a0e40h (659008) map[0m
+[0;32mI (373) esp_image: segment 3: paddr=000d0e68 vaddr=3ffb15e4 size=02b58h ( 11096) load[0m
+[0;32mI (378) esp_image: segment 4: paddr=000d39c8 vaddr=40080000 size=1570ch ( 87820) load[0m
+[0;32mI (414) esp_image: segment 5: paddr=000e90dc vaddr=50000000 size=00024h (    36) load[0m
+[0;32mI (425) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (425) boot: Disabling RNG early entropy source...[0m
+[0;32mI (435) cpu_start: Multicore app[0m
+[0;32mI (443) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (444) cpu_start: Pro cpu start user code[0m
+[0;32mI (444) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (445) app_init: Application information:[0m
+[0;32mI (449) app_init: Project name:     subscriber_led[0m
+[0;32mI (454) app_init: App version:      1[0m
+[0;32mI (457) app_init: Compile time:     Oct 20 2025 16:07:24[0m
+[0;32mI (462) app_init: ELF file SHA256:  f70ad0842...[0m
+[0;32mI (467) app_init: ESP-IDF:          v6.0-dev-2954-g5ab96242e8[0m
+[0;32mI (472) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (476) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (480) efuse_init: Chip rev:         v3.0[0m
+[0;32mI (484) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (490) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (495) heap_init: At 3FFB8AB8 len 00027548 (157 KiB): DRAM[0m
+[0;32mI (500) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (506) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (511) heap_init: At 4009570C len 0000A8F4 (42 KiB): IRAM[0m
+[0;33mW (518) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (530) spi_flash: detected chip: generic[0m
+[0;32mI (533) spi_flash: flash io: dio[0m
+[0;33mW (536) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (550) main_task: Started on CPU0[0m
+[0;32mI (560) main_task: Calling app_main()[0m
+[0;32mI (590) wifi:wifi driver task: 3ffc0b14, prio:23, stack:6656, core=0[0m
+[0;32mI (600) wifi:wifi firmware version: 62a31eb[0m
+[0;32mI (600) wifi:wifi certification version: v7.0[0m
+[0;32mI (600) wifi:config NVS flash: enabled[0m
+[0;32mI (600) wifi:config nano formatting: disabled[0m
+[0;32mI (610) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (610) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (620) wifi:Init management short buffer num: 32[0m
+[0;32mI (620) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (630) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (630) wifi:Init static rx buffer num: 10[0m
+[0;32mI (630) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (640) wifi_init: rx ba win: 6[0m
+[0;32mI (640) wifi_init: accept mbox: 6[0m
+[0;32mI (640) wifi_init: tcpip mbox: 32[0m
+[0;32mI (650) wifi_init: udp mbox: 6[0m
+[0;32mI (650) wifi_init: tcp mbox: 6[0m
+[0;32mI (650) wifi_init: tcp tx win: 5760[0m
+[0;32mI (650) wifi_init: tcp rx win: 5760[0m
+[0;32mI (660) wifi_init: tcp mss: 1440[0m
+[0;32mI (660) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (660) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (670) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (680) phy_init: phy_version 4861,b71b5ad,Aug  5 2025,11:16:06[0m
+[0;32mI (770) wifi:mode : sta (08:b6:1f:36:7e:ac)[0m
+[0;32mI (770) wifi:enable tsf[0m
+[0;32mI (770) MQTT_SUB: Wi-Fi inicializado, tentando conectar em: CASA_NOVA[0m
+[0;32mI (770) MQTT_SUB: Iniciando conexão Wi-Fi com: CASA_NOVA[0m
+[0;32mI (780) wifi:new:<7,0>, old:<1,0>, ap:<255,255>, sta:<7,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (790) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (800) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (810) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (830) wifi:connected with CASA_NOVA, aid = 25, channel 7, BW20, bssid = 98:e6:5b:16:3e:f1[0m
+[0;32mI (830) wifi:security: WPA2-PSK, phy: bgn, rssi: -68[0m
+[0;32mI (840) wifi:pm start, type: 1[0m
+
+[0;32mI (840) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (900) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (900) wifi:<ba-add>idx:0 (ifx:0, 98:e6:5b:16:3e:f1), tid:0, ssn:3, winSize:64[0m
+[0;32mI (2010) esp_netif_handlers: sta ip: 192.168.1.10, mask: 255.255.255.0, gw: 192.168.1.1[0m
+[0;32mI (2010) MQTT_SUB: Wi-Fi conectado, IP: 192.168.1.10[0m
+[0;32mI (2010) MQTT_SUB: Conexão Wi-Fi estabelecida com sucesso.[0m
+[0;32mI (2010) MQTT_SUB: Iniciando cliente MQTT...[0m
+[0;32mI (2020) MQTT_SUB: Cliente MQTT iniciado com sucesso.[0m
+[0;32mI (2620) MQTT_SUB: MQTT conectado[0m
+����������������������������������������������������������������ebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led
+[0;32mI (67670) MQTT_SUB: LED ligado[0m
+[0;32mI (67970) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (67970) MQTT_SUB: LED desligado[0m
+����������������������������������������������������������������ebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led
+[0;32mI (70020) MQTT_SUB: LED ligado[0m
+[0;32mI (70330) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (70340) MQTT_SUB: LED desligado[0m
+[0;32mI (72070) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (72070) MQTT_SUB: LED ligado[0m
+[0;32mI (72480) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (72480) MQTT_SUB: LED desligado[0m
+[0;32mI (73810) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (73810) MQTT_SUB: LED ligado[0m
+[0;32mI (74070) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (74070) MQTT_SUB: LED desligado[0m
+[0;32mI (75350) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (75350) MQTT_SUB: LED ligado[0m
+[0;32mI (75760) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (75760) MQTT_SUB: LED desligado[0m
+[0;32mI (76880) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (76880) MQTT_SUB: LED ligado[0m
+[0;32mI (80370) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (80370) MQTT_SUB: LED desligado[0m
+[0;32mI (82510) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (82510) MQTT_SUB: LED ligado[0m
+[0;32mI (85590) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (85590) MQTT_SUB: LED desligado[0m
+[0;32mI (99620) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (99620) MQTT_SUB: LED ligado[0m
+[0;32mI (104120) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (104120) MQTT_SUB: LED desligado[0m
+[0;32mI (105860) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (105860) MQTT_SUB: LED ligado[0m
+[0;32mI (106580) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (106580) MQTT_SUB: LED desligado[0m
+����������������������������������������������������������������cebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led
+[0;32mI (117330) MQTT_SUB: LED ligado[0m
+[0;32mI (117610) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (117610) MQTT_SUB: LED desligado[0m
+[0;32mI (118560) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (118560) MQTT_SUB: LED ligado[0m
+[0;32mI (118970) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (118970) MQTT_SUB: LED desligado[0m
+[0;32mI (119990) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (119990) MQTT_SUB: LED ligado[0m
+[0;32mI (120550) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (120550) MQTT_SUB: LED desligado[0m
+[0;32mI (142830) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (142830) MQTT_SUB: LED ligado[0m
+[0;32mI (147230) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (147230) MQTT_SUB: LED desligado[0m
+[0;32mI (147740) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (147740) MQTT_SUB: LED ligado[0m
+[0;32mI (148150) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (148150) MQTT_SUB: LED desligado[0m
+[0;32mI (165760) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (165760) MQTT_SUB: LED ligado[0m
+[0;32mI (166480) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (166480) MQTT_SUB: LED desligado[0m
+[0;32mI (169650) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (169650) MQTT_SUB: LED ligado[0m
+[0;32mI (170980) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (170980) MQTT_SUB: LED desligado[0m
+[0;32mI (180720) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (180720) MQTT_SUB: LED ligado[0m
+[0;32mI (181630) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (181630) MQTT_SUB: LED desligado[0m
+[0;32mI (182350) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (182350) MQTT_SUB: LED ligado[0m
+[0;32mI (183170) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (183170) MQTT_SUB: LED desligado[0m
+[0;32mI (184500) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (184500) MQTT_SUB: LED ligado[0m
+[0;32mI (186750) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (186750) MQTT_SUB: LED desligado[0m
+[0;32mI (187370) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (187370) MQTT_SUB: LED ligado[0m
+[0;32mI (189210) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (189210) MQTT_SUB: LED desligado[0m
+[0;32mI (189930) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (189930) MQTT_SUB: LED ligado[0m
+[0;32mI (190240) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (190240) MQTT_SUB: LED desligado[0m
+[0;32mI (190950) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (190950) MQTT_SUB: LED ligado[0m
+[0;32mI (191260) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (191260) MQTT_SUB: LED desligado[0m
+[0;32mI (234470) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (234470) MQTT_SUB: LED ligado[0m
+[0;32mI (234780) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (234780) MQTT_SUB: LED desligado[0m
+����������������������������������������������������������������cebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led
+[0;32mI (299900) MQTT_SUB: LED ligado[0m
+[0;32mI (300310) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (300310) MQTT_SUB: LED desligado[0m
+[0;32mI (303180) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (303180) MQTT_SUB: LED ligado[0m
+[0;32mI (303490) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (303490) MQTT_SUB: LED desligado[0m
+[0;32mI (303500) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (303500) MQTT_SUB: LED desligado[0m
+[0;32mI (303510) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (303510) MQTT_SUB: LED desligado[0m
+[0;32mI (303520) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (303520) MQTT_SUB: LED desligado[0m
+[0;32mI (303530) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (303540) MQTT_SUB: LED desligado[0m
+[0;32mI (303540) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (303550) MQTT_SUB: LED desligado[0m
+[0;32mI (303810) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (303810) MQTT_SUB: LED desligado[0m
+[0;32mI (303810) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (303820) MQTT_SUB: LED desligado[0m
+[0;32mI (303820) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (303830) MQTT_SUB: LED desligado[0m
+[0;32mI (303840) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (303840) MQTT_SUB: LED desligado[0m
+[0;32mI (303850) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (303850) MQTT_SUB: LED desligado[0m
+[0;32mI (303860) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (303860) MQTT_SUB: LED desligado[0m
+[0;32mI (304110) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (304110) MQTT_SUB: LED desligado[0m
+[0;32mI (304110) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (304120) MQTT_SUB: LED desligado[0m
+[0;32mI (304120) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (304130) MQTT_SUB: LED desligado[0m
+[0;32mI (304140) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (304140) MQTT_SUB: LED desligado[0m
+[0;32mI (304150) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (304150) MQTT_SUB: LED desligado[0m
+[0;32mI (304160) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (304170) MQTT_SUB: LED desligado[0m
+[0;32mI (304410) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (304410) MQTT_SUB: LED desligado[0m
+[0;32mI (304410) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (304420) MQTT_SUB: LED desligado[0m
+[0;32mI (304420) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (304430) MQTT_SUB: LED desligado[0m
+[0;32mI (304440) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (304440) MQTT_SUB: LED desligado[0m
+[0;32mI (304450) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (304450) MQTT_SUB: LED desligado[0m
+[0;32mI (304460) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (304470) MQTT_SUB: LED desligado[0m
+[0;32mI (304720) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (304720) MQTT_SUB: LED desligado[0m
+[0;32mI (304720) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (304730) MQTT_SUB: LED desligado[0m
+[0;32mI (304730) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (304740) MQTT_SUB: LED desligado[0m
+[0;32mI (305640) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (305640) MQTT_SUB: LED ligado[0m
+[0;32mI (305950) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (305950) MQTT_SUB: LED desligado[0m
+[0;32mI (305950) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (305960) MQTT_SUB: LED desligado[0m
+[0;32mI (305960) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (305970) MQTT_SUB: LED desligado[0m
+[0;32mI (305980) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (305980) MQTT_SUB: LED desligado[0m
+[0;32mI (305990) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (305990) MQTT_SUB: LED desligado[0m
+[0;32mI (306000) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (306010) MQTT_SUB: LED desligado[0m
+[0;32mI (306010) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (306020) MQTT_SUB: LED desligado[0m
+[0;32mI (306250) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (306250) MQTT_SUB: LED desligado[0m
+[0;32mI (306260) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (306260) MQTT_SUB: LED desligado[0m
+[0;32mI (306270) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (306270) MQTT_SUB: LED desligado[0m
+[0;32mI (306280) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (306290) MQTT_SUB: LED desligado[0m
+[0;32mI (306290) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (306300) MQTT_SUB: LED desligado[0m
+[0;32mI (306310) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (306310) MQTT_SUB: LED desligado[0m
+[0;32mI (306560) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (306560) MQTT_SUB: LED desligado[0m
+[0;32mI (306570) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (306570) MQTT_SUB: LED desligado[0m
+[0;32mI (306580) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (306580) MQTT_SUB: LED desligado[0m
+[0;32mI (306590) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (306600) MQTT_SUB: LED desligado[0m
+[0;32mI (306600) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (306610) MQTT_SUB: LED desligado[0m
+[0;32mI (306610) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (306620) MQTT_SUB: LED desligado[0m
+[0;32mI (306810) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (306820) MQTT_SUB: LED desligado[0m
+[0;32mI (306820) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (306820) MQTT_SUB: LED desligado[0m
+[0;32mI (306830) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (306840) MQTT_SUB: LED desligado[0m
+[0;32mI (307170) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (307180) MQTT_SUB: LED ligado[0m
+[0;32mI (307180) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (307180) MQTT_SUB: LED desligado[0m
+[0;32mI (307190) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (307200) MQTT_SUB: LED desligado[0m
+[0;32mI (307200) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (307210) MQTT_SUB: LED desligado[0m
+[0;32mI (307490) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (307490) MQTT_SUB: LED desligado[0m
+[0;32mI (307490) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (307500) MQTT_SUB: LED desligado[0m
+[0;32mI (307500) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (307510) MQTT_SUB: LED desligado[0m
+[0;32mI (307510) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (307520) MQTT_SUB: LED desligado[0m
+[0;32mI (307530) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (307530) MQTT_SUB: LED desligado[0m
+[0;32mI (307540) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (307540) MQTT_SUB: LED desligado[0m
+[0;32mI (307550) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (307560) MQTT_SUB: LED desligado[0m
+[0;32mI (307900) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (307900) MQTT_SUB: LED desligado[0m
+[0;32mI (307900) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (307910) MQTT_SUB: LED desligado[0m
+[0;32mI (307910) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (307920) MQTT_SUB: LED desligado[0m
+[0;32mI (307930) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (307930) MQTT_SUB: LED desligado[0m
+[0;32mI (307940) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (307940) MQTT_SUB: LED desligado[0m
+[0;32mI (307950) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (307950) MQTT_SUB: LED desligado[0m
+[0;32mI (308100) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (308100) MQTT_SUB: LED desligado[0m
+[0;32mI (308100) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (308110) MQTT_SUB: LED desligado[0m
+[0;32mI (308110) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (308120) MQTT_SUB: LED desligado[0m
+[0;32mI (308120) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (308130) MQTT_SUB: LED desligado[0m
+[0;32mI (308140) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (308140) MQTT_SUB: LED desligado[0m
+[0;32mI (308150) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (308150) MQTT_SUB: LED desligado[0m
+[0;32mI (308510) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (308510) MQTT_SUB: LED ligado[0m
+[0;32mI (308820) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (308820) MQTT_SUB: LED desligado[0m
+[0;32mI (308830) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (308830) MQTT_SUB: LED desligado[0m
+[0;32mI (308840) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (308840) MQTT_SUB: LED desligado[0m
+[0;32mI (308850) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (308860) MQTT_SUB: LED desligado[0m
+[0;32mI (308860) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (308870) MQTT_SUB: LED desligado[0m
+[0;32mI (309220) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (309220) MQTT_SUB: LED desligado[0m
+[0;32mI (309230) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (309230) MQTT_SUB: LED desligado[0m
+[0;32mI (309240) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (309250) MQTT_SUB: LED desligado[0m
+[0;32mI (309250) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (309260) MQTT_SUB: LED desligado[0m
+[0;32mI (309260) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (309270) MQTT_SUB: LED desligado[0m
+[0;32mI (309280) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (309280) MQTT_SUB: LED desligado[0m
+[0;32mI (309530) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (309530) MQTT_SUB: LED desligado[0m
+[0;32mI (309540) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (309540) MQTT_SUB: LED desligado[0m
+[0;32mI (309550) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (309550) MQTT_SUB: LED desligado[0m
+[0;32mI (309560) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (309560) MQTT_SUB: LED desligado[0m
+[0;32mI (309570) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (309580) MQTT_SUB: LED desligado[0m
+[0;32mI (309580) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (309590) MQTT_SUB: LED desligado[0m
+[0;32mI (309600) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (309600) MQTT_SUB: LED desligado[0m
+[0;32mI (310450) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (310450) MQTT_SUB: LED desligado[0m
+[0;32mI (310460) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (310460) MQTT_SUB: LED desligado[0m
+[0;32mI (310470) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (310480) MQTT_SUB: LED desligado[0m
+[0;32mI (310480) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (310490) MQTT_SUB: LED ligado[0m
+[0;32mI (310490) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (310500) MQTT_SUB: LED desligado[0m
+[0;32mI (310510) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (310510) MQTT_SUB: LED desligado[0m
+[0;32mI (310520) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (310520) MQTT_SUB: LED desligado[0m
+[0;32mI (310530) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (310540) MQTT_SUB: LED desligado[0m
+[0;32mI (310860) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (310860) MQTT_SUB: LED desligado[0m
+[0;32mI (310860) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (310870) MQTT_SUB: LED desligado[0m
+[0;32mI (310880) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (310880) MQTT_SUB: LED desligado[0m
+[0;32mI (310890) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (310890) MQTT_SUB: LED desligado[0m
+[0;32mI (310900) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (310900) MQTT_SUB: LED desligado[0m
+[0;32mI (310910) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (310920) MQTT_SUB: LED desligado[0m
+[0;32mI (310920) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (310930) MQTT_SUB: LED desligado[0m
+[0;32mI (310940) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (310940) MQTT_SUB: LED desligado[0m
+[0;32mI (310950) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (310950) MQTT_SUB: LED desligado[0m
+[0;32mI (310960) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (310960) MQTT_SUB: LED desligado[0m
+[0;32mI (310970) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (310980) MQTT_SUB: LED desligado[0m
+[0;32mI (310980) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (310990) MQTT_SUB: LED desligado[0m
+[0;32mI (311170) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (311170) MQTT_SUB: LED desligado[0m
+[0;32mI (311310) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (311310) MQTT_SUB: LED desligado[0m
+[0;32mI (311320) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (311320) MQTT_SUB: LED desligado[0m
+[0;32mI (311330) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (311330) MQTT_SUB: LED desligado[0m
+[0;32mI (311340) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (311340) MQTT_SUB: LED desligado[0m
+[0;32mI (311350) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (311360) MQTT_SUB: LED desligado[0m
+[0;32mI (311360) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (311370) MQTT_SUB: LED desligado[0m
+[0;32mI (311370) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (311380) MQTT_SUB: LED desligado[0m
+[0;32mI (311390) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (311390) MQTT_SUB: LED desligado[0m
+[0;32mI (311470) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (311470) MQTT_SUB: LED desligado[0m
+[0;32mI (311480) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (311480) MQTT_SUB: LED desligado[0m
+[0;32mI (311490) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (311490) MQTT_SUB: LED desligado[0m
+����������������������������������������������������������������cebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led
+[0;32mI (680820) MQTT_SUB: LED ligado[0m
+[0;32mI (684090) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (684090) MQTT_SUB: LED ligado[0m
+[0;32mI (684360) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (684360) MQTT_SUB: LED desligado[0m
+[0;32mI (684360) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (684370) MQTT_SUB: LED ligado[0m
+[0;32mI (684380) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (684380) MQTT_SUB: LED desligado[0m
+[0;32mI (686240) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (686250) MQTT_SUB: LED desligado[0m
+[0;32mI (686450) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (686450) MQTT_SUB: LED ligado[0m
+[0;32mI (686460) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (686460) MQTT_SUB: LED desligado[0m
+[0;32mI (686470) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (686470) MQTT_SUB: LED ligado[0m
+[0;32mI (686480) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (686480) MQTT_SUB: LED desligado[0m
+[0;32mI (689020) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (689020) MQTT_SUB: LED desligado[0m
+[0;32mI (689440) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (689440) MQTT_SUB: LED ligado[0m
+[0;32mI (689440) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (689450) MQTT_SUB: LED desligado[0m
+[0;32mI (689450) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (689460) MQTT_SUB: LED ligado[0m
+[0;32mI (689460) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (689470) MQTT_SUB: LED desligado[0m
+[0;32mI (689480) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (689480) MQTT_SUB: LED ligado[0m
+[0;32mI (689490) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (689490) MQTT_SUB: LED desligado[0m
+[0;32mI (689500) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (689500) MQTT_SUB: LED ligado[0m
+[0;32mI (695470) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (695470) MQTT_SUB: LED ligado[0m
+[0;32mI (698940) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (698940) MQTT_SUB: LED ligado[0m
+[0;32mI (699150) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (699150) MQTT_SUB: LED desligado[0m
+[0;32mI (701090) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (701090) MQTT_SUB: LED ligado[0m
+[0;32mI (701500) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (701500) MQTT_SUB: LED desligado[0m
+[0;32mI (704160) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (704170) MQTT_SUB: LED ligado[0m
+[0;32mI (704470) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (704470) MQTT_SUB: LED desligado[0m
+[0;32mI (705800) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (705810) MQTT_SUB: LED desligado[0m
+[0;32mI (706210) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (706220) MQTT_SUB: LED ligado[0m
+[0;32mI (706220) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (706220) MQTT_SUB: LED desligado[0m
+[0;32mI (706230) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (706240) MQTT_SUB: LED ligado[0m
+[0;32mI (706620) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (706620) MQTT_SUB: LED desligado[0m
+[0;32mI (708470) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (708470) MQTT_SUB: LED ligado[0m
+[0;32mI (708680) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (708680) MQTT_SUB: LED desligado[0m
+[0;32mI (708680) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (708690) MQTT_SUB: LED desligado[0m
+[0;32mI (709080) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (709080) MQTT_SUB: LED ligado[0m
+[0;32mI (718500) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (718500) MQTT_SUB: LED desligado[0m
+[0;32mI (718910) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (718910) MQTT_SUB: LED ligado[0m
+[0;32mI (718920) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (718920) MQTT_SUB: LED desligado[0m
+[0;32mI (718930) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (718940) MQTT_SUB: LED ligado[0m
+[0;32mI (720340) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (720340) MQTT_SUB: LED desligado[0m
+[0;32mI (720610) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (720610) MQTT_SUB: LED ligado[0m
+[0;32mI (720610) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (720620) MQTT_SUB: LED desligado[0m
+[0;32mI (728020) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (728020) MQTT_SUB: LED ligado[0m
+[0;32mI (728230) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (728230) MQTT_SUB: LED desligado[0m
+[0;32mI (728230) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (728240) MQTT_SUB: LED ligado[0m
+[0;32mI (728250) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (728250) MQTT_SUB: LED desligado[0m
+[0;32mI (729360) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (729360) MQTT_SUB: LED desligado[0m
+[0;32mI (729600) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (729600) MQTT_SUB: LED ligado[0m
+[0;32mI (729600) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (729610) MQTT_SUB: LED desligado[0m
+[0;32mI (731710) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (731710) MQTT_SUB: LED ligado[0m
+[0;32mI (732020) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (732020) MQTT_SUB: LED desligado[0m
+[0;32mI (732030) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (732030) MQTT_SUB: LED ligado[0m
+[0;32mI (732040) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (732040) MQTT_SUB: LED desligado[0m
+[0;32mI (740790) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (740790) MQTT_SUB: LED ligado[0m
+[0;32mI (742360) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (742360) MQTT_SUB: LED desligado[0m
+[0;32mI (742670) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (742670) MQTT_SUB: LED ligado[0m
+[0;32mI (742670) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (742680) MQTT_SUB: LED desligado[0m
+[0;32mI (742680) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (742690) MQTT_SUB: LED ligado[0m
+[0;32mI (744100) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (744100) MQTT_SUB: LED desligado[0m
+[0;32mI (744510) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (744510) MQTT_SUB: LED ligado[0m
+[0;32mI (744520) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (744520) MQTT_SUB: LED desligado[0m
+[0;32mI (744530) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (744530) MQTT_SUB: LED ligado[0m
+[0;32mI (745940) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (745940) MQTT_SUB: LED ligado[0m
+[0;32mI (746250) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (746250) MQTT_SUB: LED desligado[0m
+[0;32mI (746250) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (746260) MQTT_SUB: LED ligado[0m
+[0;32mI (746270) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (746270) MQTT_SUB: LED desligado[0m
+[0;32mI (748920) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (748920) MQTT_SUB: LED ligado[0m
+[0;32mI (749220) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (749220) MQTT_SUB: LED desligado[0m
+[0;32mI (749230) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (749230) MQTT_SUB: LED ligado[0m
+[0;32mI (751160) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (751160) MQTT_SUB: LED ligado[0m
+[0;32mI (751310) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (751310) MQTT_SUB: LED desligado[0m
+[0;32mI (751320) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (751320) MQTT_SUB: LED ligado[0m
+[0;32mI (751330) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (751340) MQTT_SUB: LED desligado[0m
+[0;32mI (754340) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (754340) MQTT_SUB: LED desligado[0m
+[0;32mI (754600) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (754600) MQTT_SUB: LED ligado[0m
+[0;32mI (754610) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (754610) MQTT_SUB: LED desligado[0m
+[0;32mI (754620) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (754620) MQTT_SUB: LED ligado[0m
+[0;32mI (754630) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (754640) MQTT_SUB: LED desligado[0m
+[0;32mI (773490) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (773490) MQTT_SUB: LED ligado[0m
+[0;32mI (773800) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (773800) MQTT_SUB: LED desligado[0m
+[0;32mI (773800) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (773810) MQTT_SUB: LED ligado[0m
+[0;32mI (775230) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (775230) MQTT_SUB: LED desligado[0m
+[0;32mI (775530) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (775540) MQTT_SUB: LED ligado[0m
+[0;32mI (778610) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (778610) MQTT_SUB: LED desligado[0m
+[0;32mI (778830) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (778830) MQTT_SUB: LED ligado[0m
+[0;32mI (779840) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (779840) MQTT_SUB: LED desligado[0m
+[0;32mI (780250) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (780250) MQTT_SUB: LED ligado[0m
+[0;32mI (780250) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (780260) MQTT_SUB: LED desligado[0m
+[0;32mI (811790) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (811790) MQTT_SUB: LED ligado[0m
+[0;32mI (812090) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (812090) MQTT_SUB: LED desligado[0m
+[0;32mI (812100) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (812100) MQTT_SUB: LED ligado[0m
+[0;32mI (813630) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (813630) MQTT_SUB: LED ligado[0m
+[0;32mI (813860) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (813860) MQTT_SUB: LED desligado[0m
+[0;32mI (813930) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (813930) MQTT_SUB: LED ligado[0m
+[0;32mI (815780) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (815780) MQTT_SUB: LED ligado[0m
+[0;32mI (816090) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (816090) MQTT_SUB: LED desligado[0m
+[0;32mI (816090) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (816100) MQTT_SUB: LED ligado[0m
+[0;32mI (816100) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (816110) MQTT_SUB: LED desligado[0m
+[0;32mI (849980) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (849980) MQTT_SUB: LED desligado[0m
+[0;32mI (854480) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (854490) MQTT_SUB: LED ligado[0m
+[0;32mI (868410) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (868410) MQTT_SUB: LED ligado[0m
+[0;32mI (869020) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (869020) MQTT_SUB: LED desligado[0m
+[0;32mI (870460) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (870460) MQTT_SUB: LED ligado[0m
+[0;32mI (870970) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (870970) MQTT_SUB: LED desligado[0m
+[0;32mI (872400) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (872400) MQTT_SUB: LED ligado[0m
+[0;32mI (900050) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (900050) MQTT_SUB: LED desligado[0m
+[0;32mI (901590) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (901590) MQTT_SUB: LED ligado[0m
+[0;32mI (943570) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (943570) MQTT_SUB: LED ligado[0m
+[0;32mI (996200) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (996200) MQTT_SUB: LED desligado[0m
+[0;32mI (996510) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (996510) MQTT_SUB: LED ligado[0m
+[0;32mI (996510) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (996520) MQTT_SUB: LED desligado[0m
+[0;32mI (997840) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (997840) MQTT_SUB: LED ligado[0m
+[0;32mI (998090) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (998090) MQTT_SUB: LED desligado[0m
+[0;32mI (999170) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (999170) MQTT_SUB: LED ligado[0m
+[0;32mI (999480) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (999480) MQTT_SUB: LED desligado[0m
+[0;32mI (1000500) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1000500) MQTT_SUB: LED desligado[0m
+[0;32mI (1023030) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1023030) MQTT_SUB: LED desligado[0m
+[0;32mI (1023350) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1023360) MQTT_SUB: LED ligado[0m
+[0;32mI (1023360) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1023360) MQTT_SUB: LED desligado[0m
+[0;32mI (1024560) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1024570) MQTT_SUB: LED desligado[0m
+[0;32mI (1024980) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1024980) MQTT_SUB: LED ligado[0m
+[0;32mI (1027230) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1027230) MQTT_SUB: LED ligado[0m
+[0;32mI (1027530) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1027530) MQTT_SUB: LED desligado[0m
+[0;32mI (1027540) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1027540) MQTT_SUB: LED ligado[0m
+[0;32mI (1028670) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1028670) MQTT_SUB: LED desligado[0m
+[0;32mI (1028970) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1028970) MQTT_SUB: LED ligado[0m
+[0;32mI (1030300) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1030300) MQTT_SUB: LED ligado[0m
+[0;32mI (1030610) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1030610) MQTT_SUB: LED desligado[0m
+[0;32mI (1030620) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1030620) MQTT_SUB: LED ligado[0m
+[0;32mI (1030630) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1030630) MQTT_SUB: LED desligado[0m
+[0;32mI (1032240) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1032240) MQTT_SUB: LED ligado[0m
+[0;32mI (1032550) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1032550) MQTT_SUB: LED desligado[0m
+[0;32mI (1032560) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1032560) MQTT_SUB: LED ligado[0m
+[0;32mI (1034200) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1034200) MQTT_SUB: LED ligado[0m
+[0;32mI (1034500) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1034500) MQTT_SUB: LED desligado[0m
+[0;32mI (1034500) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1034510) MQTT_SUB: LED ligado[0m
+����������������������������������������������������������������ecebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led
+[0;32mI (1078120) MQTT_SUB: LED desligado[0m
+[0;32mI (1078430) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1078430) MQTT_SUB: LED ligado[0m
+[0;32mI (1078430) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1078440) MQTT_SUB: LED desligado[0m
+[0;32mI (1079550) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1079550) MQTT_SUB: LED desligado[0m
+[0;32mI (1079960) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1079960) MQTT_SUB: LED ligado[0m
+[0;32mI (1079970) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1079970) MQTT_SUB: LED desligado[0m
+[0;32mI (1083540) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1083540) MQTT_SUB: LED ligado[0m
+[0;32mI (1083850) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1083850) MQTT_SUB: LED desligado[0m
+[0;32mI (1083860) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1083860) MQTT_SUB: LED ligado[0m
+[0;32mI (1083870) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1083880) MQTT_SUB: LED desligado[0m
+[0;32mI (1084770) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1084780) MQTT_SUB: LED desligado[0m
+[0;32mI (1085080) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1085080) MQTT_SUB: LED ligado[0m
+[0;32mI (1085090) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1085090) MQTT_SUB: LED desligado[0m
+����������������������������������������������������������������ecebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led
+[0;32mI (1180210) MQTT_SUB: LED ligado[0m
+[0;32mI (1180420) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1180420) MQTT_SUB: LED desligado[0m
+[0;32mI (1180420) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1180430) MQTT_SUB: LED ligado[0m
+[0;32mI (1180430) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1180440) MQTT_SUB: LED desligado[0m
+[0;32mI (1180450) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1180450) MQTT_SUB: LED ligado[0m
+[0;32mI (1180830) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1180830) MQTT_SUB: LED desligado[0m
+[0;32mI (1180830) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1180840) MQTT_SUB: LED ligado[0m
+[0;32mI (1183590) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1183590) MQTT_SUB: LED desligado[0m
+[0;32mI (1183850) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1183850) MQTT_SUB: LED ligado[0m
+[0;32mI (1183850) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1183860) MQTT_SUB: LED desligado[0m
+[0;32mI (1183860) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1183870) MQTT_SUB: LED ligado[0m
+[0;32mI (1186060) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1186060) MQTT_SUB: LED ligado[0m
+[0;32mI (1186300) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1186300) MQTT_SUB: LED desligado[0m
+[0;32mI (1186310) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1186310) MQTT_SUB: LED ligado[0m
+[0;32mI (1186320) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1186330) MQTT_SUB: LED desligado[0m
+[0;32mI (1187990) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1187990) MQTT_SUB: LED ligado[0m
+[0;32mI (1188300) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1188300) MQTT_SUB: LED desligado[0m
+[0;32mI (1188300) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1188310) MQTT_SUB: LED ligado[0m
+[0;32mI (1189730) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1189730) MQTT_SUB: LED ligado[0m
+[0;32mI (1190040) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1190040) MQTT_SUB: LED desligado[0m
+[0;32mI (1190040) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1190050) MQTT_SUB: LED ligado[0m
+[0;32mI (1192190) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1192190) MQTT_SUB: LED desligado[0m
+[0;32mI (1192500) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1192500) MQTT_SUB: LED ligado[0m
+[0;32mI (1192500) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1192510) MQTT_SUB: LED desligado[0m
+[0;32mI (1192520) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1192520) MQTT_SUB: LED ligado[0m
+[0;32mI (1193520) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1193520) MQTT_SUB: LED ligado[0m
+[0;32mI (1193730) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1193730) MQTT_SUB: LED desligado[0m
+[0;32mI (1193730) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1193740) MQTT_SUB: LED ligado[0m
+[0;32mI (1193740) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1193750) MQTT_SUB: LED desligado[0m
+[0;32mI (1193760) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1193760) MQTT_SUB: LED ligado[0m
+[0;32mI (1273590) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1273590) MQTT_SUB: LED desligado[0m
+[0;32mI (1273830) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1273830) MQTT_SUB: LED ligado[0m
+[0;32mI (1273840) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1273840) MQTT_SUB: LED desligado[0m
+[0;32mI (1275130) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1275130) MQTT_SUB: LED desligado[0m
+[0;32mI (1275440) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1275440) MQTT_SUB: LED ligado[0m
+[0;32mI (1275440) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1275450) MQTT_SUB: LED desligado[0m
+[0;32mI (1276570) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1276570) MQTT_SUB: LED desligado[0m
+[0;32mI (1276870) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1276870) MQTT_SUB: LED ligado[0m
+[0;32mI (1348140) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1348140) MQTT_SUB: LED desligado[0m
+[0;32mI (1348450) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1348450) MQTT_SUB: LED ligado[0m
+[0;32mI (1348450) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1348460) MQTT_SUB: LED desligado[0m
+[0;32mI (1351210) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1351210) MQTT_SUB: LED desligado[0m
+[0;32mI (1351520) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1351520) MQTT_SUB: LED ligado[0m
+[0;32mI (1353770) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1353770) MQTT_SUB: LED ligado[0m
+[0;32mI (1354080) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1354080) MQTT_SUB: LED desligado[0m
+[0;32mI (1425750) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1425750) MQTT_SUB: LED desligado[0m
+[0;32mI (1426070) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1426070) MQTT_SUB: LED ligado[0m
+[0;32mI (1426070) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1426080) MQTT_SUB: LED desligado[0m
+[0;32mI (1426090) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1426090) MQTT_SUB: LED ligado[0m
+[0;32mI (1426100) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1426100) MQTT_SUB: LED desligado[0m
+[0;32mI (1426370) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1426370) MQTT_SUB: LED ligado[0m
+[0;32mI (1426380) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1426380) MQTT_SUB: LED desligado[0m
+[0;32mI (1426390) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1426400) MQTT_SUB: LED ligado[0m
+[0;32mI (1426400) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1426410) MQTT_SUB: LED desligado[0m
+[0;32mI (1426410) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1426420) MQTT_SUB: LED ligado[0m
+[0;32mI (1426430) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1426430) MQTT_SUB: LED desligado[0m
+[0;32mI (1426550) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1426550) MQTT_SUB: LED ligado[0m
+[0;32mI (1426880) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1426880) MQTT_SUB: LED desligado[0m
+[0;32mI (1426890) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1426890) MQTT_SUB: LED ligado[0m
+[0;32mI (1426900) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1426910) MQTT_SUB: LED desligado[0m
+[0;32mI (1426910) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1426920) MQTT_SUB: LED ligado[0m
+[0;32mI (1426920) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1426930) MQTT_SUB: LED desligado[0m
+[0;32mI (1426940) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1426940) MQTT_SUB: LED ligado[0m
+[0;32mI (1427300) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1427300) MQTT_SUB: LED desligado[0m
+[0;32mI (1427300) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1427310) MQTT_SUB: LED ligado[0m
+[0;32mI (1427310) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1427320) MQTT_SUB: LED desligado[0m
+[0;32mI (1427330) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1427330) MQTT_SUB: LED ligado[0m
+[0;32mI (1427340) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1427340) MQTT_SUB: LED desligado[0m
+[0;32mI (1427350) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1427350) MQTT_SUB: LED ligado[0m
+[0;32mI (1427360) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1427370) MQTT_SUB: LED desligado[0m
+[0;32mI (1427370) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1427380) MQTT_SUB: LED ligado[0m
+[0;32mI (1427380) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1427390) MQTT_SUB: LED desligado[0m
+[0;32mI (1427400) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1427400) MQTT_SUB: LED ligado[0m
+[0;32mI (1427410) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1427410) MQTT_SUB: LED desligado[0m
+[0;32mI (1427600) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1427600) MQTT_SUB: LED ligado[0m
+[0;32mI (1427610) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1427610) MQTT_SUB: LED desligado[0m
+[0;32mI (1427620) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1427620) MQTT_SUB: LED ligado[0m
+[0;32mI (1427630) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1427630) MQTT_SUB: LED desligado[0m
+[0;32mI (1427640) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1427650) MQTT_SUB: LED ligado[0m
+[0;32mI (1427810) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1427810) MQTT_SUB: LED desligado[0m
+[0;32mI (1427810) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1427820) MQTT_SUB: LED ligado[0m
+[0;32mI (1427830) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1427830) MQTT_SUB: LED desligado[0m
+[0;32mI (1427840) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1427840) MQTT_SUB: LED ligado[0m
+[0;32mI (1427850) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1427850) MQTT_SUB: LED desligado[0m
+[0;32mI (1427860) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1427860) MQTT_SUB: LED ligado[0m
+[0;32mI (1428220) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1428220) MQTT_SUB: LED desligado[0m
+[0;32mI (1428230) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1428230) MQTT_SUB: LED ligado[0m
+[0;32mI (1428240) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1428240) MQTT_SUB: LED desligado[0m
+[0;32mI (1428250) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1428250) MQTT_SUB: LED ligado[0m
+[0;32mI (1428260) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1428260) MQTT_SUB: LED desligado[0m
+[0;32mI (1428270) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1428280) MQTT_SUB: LED ligado[0m
+[0;32mI (1428630) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1428630) MQTT_SUB: LED desligado[0m
+[0;32mI (1428630) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1428640) MQTT_SUB: LED ligado[0m
+[0;32mI (1428640) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1428650) MQTT_SUB: LED desligado[0m
+[0;32mI (1428660) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1428660) MQTT_SUB: LED ligado[0m
+[0;32mI (1428670) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1428670) MQTT_SUB: LED desligado[0m
+[0;32mI (1428680) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1428680) MQTT_SUB: LED ligado[0m
+[0;32mI (1428690) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1428700) MQTT_SUB: LED desligado[0m
+[0;32mI (1428700) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1428710) MQTT_SUB: LED ligado[0m
+[0;32mI (1428710) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1428720) MQTT_SUB: LED desligado[0m
+[0;32mI (1428730) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1428730) MQTT_SUB: LED ligado[0m
+[0;32mI (1428740) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1428740) MQTT_SUB: LED desligado[0m
+[0;32mI (1428750) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1428750) MQTT_SUB: LED ligado[0m
+[0;32mI (1428760) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1428770) MQTT_SUB: LED desligado[0m
+[0;32mI (1428940) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1428940) MQTT_SUB: LED ligado[0m
+[0;32mI (1428940) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1428950) MQTT_SUB: LED desligado[0m
+[0;32mI (1428950) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1428960) MQTT_SUB: LED ligado[0m
+[0;32mI (1591950) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1591950) MQTT_SUB: LED ligado[0m
+[0;32mI (1592250) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1592250) MQTT_SUB: LED desligado[0m
+[0;32mI (1592260) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1592260) MQTT_SUB: LED ligado[0m
+[0;32mI (1593690) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1593690) MQTT_SUB: LED desligado[0m
+[0;32mI (1594000) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1594000) MQTT_SUB: LED ligado[0m
+[0;32mI (1594000) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1594010) MQTT_SUB: LED desligado[0m
+[0;32mI (1596350) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1596350) MQTT_SUB: LED ligado[0m
+[0;32mI (1596640) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1596640) MQTT_SUB: LED desligado[0m
+[0;32mI (1596650) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: ligar_led[0m
+[0;32mI (1596650) MQTT_SUB: LED ligado[0m
+[0;32mI (1598300) MQTT_SUB: Mensagem recebida [topic=projeto_patrick_felipe/esp/comando/led]: desligar_led[0m
+[0;32mI (1598300) MQTT_SUB: LED desligado[0m
+[0;32mI (1598600) MQTT_SUB: Mens

@@ -1,0 +1,2 @@
+source /home/f-k-s/esp/projetos/subscriber_led/build/bootloader/gdbinit/symbols
+source /home/f-k-s/esp/projetos/subscriber_led/build/bootloader/gdbinit/connect

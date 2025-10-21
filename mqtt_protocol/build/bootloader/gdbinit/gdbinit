@@ -1,0 +1,2 @@
+source /home/f-k-s/esp/projetos/mqtt_protocol/build/bootloader/gdbinit/symbols
+source /home/f-k-s/esp/projetos/mqtt_protocol/build/bootloader/gdbinit/connect
